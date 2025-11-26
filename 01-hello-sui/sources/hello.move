@@ -44,10 +44,4 @@ module hello_sui::hello {
 
     // ===== Funções de Leitura (View Functions) =====
     
-    /// Retorna o texto da mensagem
-    public fun get_text(message: &HelloMessage): String {
-        // TODO: Retorne o campo text do objeto message
-        // message.???
-        message.text
-    }
 }

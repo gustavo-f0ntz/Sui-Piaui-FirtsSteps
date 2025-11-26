@@ -29,8 +29,4 @@ module hello_sui::hello {
         transfer::transfer(message, tx_context::sender(ctx));
     }
     
-    /// Retorna o texto da mensagem
-    public fun get_text(message: &HelloMessage): String {
-        message.text
-    }
 }
